@@ -1,7 +1,7 @@
 # ✌️ Hi! I'm Darkio Hyoton 🛸  
 *(Cybersecurity Specialist | Systems & Infrastructure Engineer | DevOps)*
 
-![Description]([https://media.tenor.com/rSDt2MyelfEAAAAM/manhattan-cafe-uma-musume.gif](https://media.tenor.com/nKWaxEp-2gwAAAAM/rindou-shokugeki-no-soma.gif))
+![Description](https://media.tenor.com/nKWaxEp-2gwAAAAM/rindou-shokugeki-no-soma.gif)
 
 I’m a **Systems Engineer and Cybersecurity Specialist** with experience in:  
 🔹 **Pentesting & Security Audits** (web apps, infrastructure, and mobile).  
